@@ -103,3 +103,11 @@ p{margin-bottom:1.05rem;line-height:1.8}
 .pc-card.p-4{padding:1.85rem!important}
 .pc-card h4,.pc-card h5{margin-top:.25rem;margin-bottom:.65rem}
 .pc-card p{line-height:1.75}
+
+/* Keep long forms usable on small screens. */
+.modal { overflow-y: auto !important; }
+.modal .modal-dialog { max-height: calc(100dvh - 2rem); }
+.modal .modal-content { display: flex; flex-direction: column; max-height: calc(100dvh - 2rem); overflow: hidden; }
+.modal .modal-content > form { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; }
+.modal .modal-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.modal .modal-header, .modal .modal-footer { flex-shrink: 0; }
