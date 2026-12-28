@@ -1,0 +1,17 @@
+PAWCARE - START HERE
+
+1. Extract this ZIP file first.
+2. Double-click RUN-PAWCARE.bat.
+3. Wait for first-time PHP setup and database setup to finish.
+4. Your browser opens http://127.0.0.1:8000.
+5. Keep the black window open. Press CTRL+C in it to stop PAWCARE.
+
+No XAMPP / Laragon / MySQL installation is needed for local use.
+
+DEMO ACCOUNTS
+Admin:    admin / 0000
+Staff:    staff / 1111
+Customer: customer / 1234
+
+SQL FILE: database/pawcare_db.sql (MySQL/MariaDB import)
+LOCAL DB: database/database.sqlite (created automatically using Laravel migrations)
