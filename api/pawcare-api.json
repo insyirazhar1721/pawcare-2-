@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "project": "PAWCARE Animal Rescue, Care & Adoption Management System",
+  "version": "1.0",
+  "endpoints": {
+    "GET /api/animals.php": "List all animals with vaccination, allergy, and medical conditions",
+    "GET /api/care-records.php": "List veterinary and care records for all animals",
+    "GET /api/monthly-stats.php": "Monthly rescue, adoption, and donation metrics"
+  },
+  "sample_animals": [
+    {
+      "id": 1,
+      "name": "Luna",
+      "type": "Cat",
+      "breed": "Domestic Shorthair",
+      "vaccinated": "Yes",
+      "vaccine_date": "2026-08-14",
+      "allergies": "None",
+      "conditions": "None",
+      "status": "Available",
+      "rescue_date": "2026-07-05"
+    },
+    {
+      "id": 3,
+      "name": "Mochi",
+      "type": "Cat",
+      "breed": "Persian Mix",
+      "vaccinated": "Yes",
+      "vaccine_date": "2026-08-20",
+      "allergies": "Dust sensitivity",
+      "conditions": "Mild Asthma (controlled)",
+      "status": "Available",
+      "rescue_date": "2026-08-01"
+    }
+  ]
+}
